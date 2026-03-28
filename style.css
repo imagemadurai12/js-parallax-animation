@@ -1,0 +1,87 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+
+nav{
+    height: 10vh;
+    background: linear-gradient(to top,white,#947CFF);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top:0px;
+    z-index: 300;
+    transition: 0.7s all !important;
+}
+nav h1 a{
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+    text-shadow: 0px 0px 10px rgb(0,0,0,0.5);
+    text-transform: uppercase;
+}
+
+
+#banner{
+    height: 90vh;
+    background-color: lightgray;
+    position: relative;
+    display: flex;
+    align-items: top;
+    justify-content: center;
+}
+#banner img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+#banner h1{
+    position: absolute;
+    margin-top: 100px;
+    font-size: 100px;
+    color: white;
+    text-transform: uppercase;
+    text-shadow: 0px 0px 10px rgb(0,0,0,0.5);
+}
+
+#info{
+    padding: 50px;
+}
+#info p{
+    line-height: 4;
+}
+
+footer{
+    height: 10vh;
+    background: linear-gradient(to top,white,#947CFF);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer p, footer p a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    text-shadow: 0px 0px 10px rgb(0,0,0,0.5);
+    text-transform: uppercase;
+}
+footer p a{
+    text-decoration: underline;
+}
+
+.btmFirst{
+    z-index: 200;
+}
+.btmSecond{
+    z-index: 150;
+}
+.btmSmall{
+    z-index: 100;
+}
